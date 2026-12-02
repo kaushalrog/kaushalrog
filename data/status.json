@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:47:48Z",
+  "generated_at": "2026-12-02T10:50:43Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 41,
@@ -13,12 +13,12 @@
     "streak_days": null
   },
   "latest": {
-    "label": "FORK",
-    "repo": "AppFlowy-IO/AppFlowy-Docs",
-    "url": "https://github.com/AppFlowy-IO/AppFlowy-Docs",
+    "label": "STAR",
+    "repo": "pingdotgg/t3code",
+    "url": "https://github.com/pingdotgg/t3code",
     "detail": "",
-    "at": "2026-11-25T17:23:07Z",
-    "ago": "5 days ago"
+    "at": "2026-12-01T17:44:56Z",
+    "ago": "17 hours ago"
   },
   "projects": [
     {
@@ -44,7 +44,7 @@
       "exists": true,
       "stars": 1,
       "pushed_at": "2026-11-15T16:27:48Z",
-      "last_push": "15 days ago",
+      "last_push": "16 days ago",
       "commits_30d": 1,
       "ci": null,
       "ci_run_url": null
@@ -80,12 +80,20 @@
   ],
   "feed": [
     {
+      "label": "STAR",
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "detail": "",
+      "at": "2026-12-01T17:44:56Z",
+      "ago": "17 hours ago"
+    },
+    {
       "label": "FORK",
       "repo": "AppFlowy-IO/AppFlowy-Docs",
       "url": "https://github.com/AppFlowy-IO/AppFlowy-Docs",
       "detail": "",
       "at": "2026-11-25T17:23:07Z",
-      "ago": "5 days ago"
+      "ago": "6 days ago"
     },
     {
       "label": "COMMENT",
@@ -93,7 +101,7 @@
       "url": "https://github.com/tscircuit/contribution-tracker",
       "detail": "",
       "at": "2026-11-25T16:46:38Z",
-      "ago": "5 days ago"
+      "ago": "6 days ago"
     },
     {
       "label": "FORK",
@@ -109,7 +117,7 @@
       "url": "https://github.com/algora-io/algora",
       "detail": "",
       "at": "2026-11-25T04:24:01Z",
-      "ago": "6 days ago"
+      "ago": "7 days ago"
     },
     {
       "label": "FORK",
@@ -117,7 +125,7 @@
       "url": "https://github.com/grafana/grafana",
       "detail": "",
       "at": "2026-11-25T03:56:48Z",
-      "ago": "6 days ago"
+      "ago": "7 days ago"
     },
     {
       "label": "PUSH",
@@ -125,7 +133,7 @@
       "url": "https://github.com/kaushalrog/study_iit",
       "detail": "Pushed code",
       "at": "2026-11-19T13:11:45Z",
-      "ago": "11 days ago"
+      "ago": "12 days ago"
     },
     {
       "label": "PUSH",
@@ -133,14 +141,6 @@
       "url": "https://github.com/kaushalrog/orbit-web",
       "detail": "Pushed code",
       "at": "2026-11-19T13:09:20Z",
-      "ago": "11 days ago"
-    },
-    {
-      "label": "CREATE",
-      "repo": "kaushalrog/edemo",
-      "url": "https://github.com/kaushalrog/edemo",
-      "detail": "branch main",
-      "at": "2026-11-18T18:22:36Z",
       "ago": "12 days ago"
     }
   ],
