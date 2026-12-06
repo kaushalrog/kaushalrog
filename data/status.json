@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:57:53Z",
+  "generated_at": "2026-12-06T00:01:47Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 41,
@@ -13,12 +13,12 @@
     "streak_days": null
   },
   "latest": {
-    "label": "STAR",
-    "repo": "pingdotgg/t3code",
-    "url": "https://github.com/pingdotgg/t3code",
-    "detail": "",
-    "at": "2026-12-01T17:44:56Z",
-    "ago": "4 days ago"
+    "label": "PUSH",
+    "repo": "trivora26/sns214",
+    "url": "https://github.com/trivora26/sns214",
+    "detail": "Pushed code",
+    "at": "2026-12-05T18:51:49Z",
+    "ago": "5 hours ago"
   },
   "projects": [
     {
@@ -80,6 +80,30 @@
   ],
   "feed": [
     {
+      "label": "PUSH",
+      "repo": "trivora26/sns214",
+      "url": "https://github.com/trivora26/sns214",
+      "detail": "Pushed code",
+      "at": "2026-12-05T18:51:49Z",
+      "ago": "5 hours ago"
+    },
+    {
+      "label": "PUSH",
+      "repo": "trivora26/sns214",
+      "url": "https://github.com/trivora26/sns214",
+      "detail": "Pushed code",
+      "at": "2026-12-05T18:00:18Z",
+      "ago": "6 hours ago"
+    },
+    {
+      "label": "PUSH",
+      "repo": "trivora26/sns214",
+      "url": "https://github.com/trivora26/sns214",
+      "detail": "Pushed code",
+      "at": "2026-12-05T15:42:58Z",
+      "ago": "8 hours ago"
+    },
+    {
       "label": "STAR",
       "repo": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
@@ -118,30 +142,6 @@
       "detail": "",
       "at": "2026-11-25T04:24:01Z",
       "ago": "10 days ago"
-    },
-    {
-      "label": "FORK",
-      "repo": "grafana/grafana",
-      "url": "https://github.com/grafana/grafana",
-      "detail": "",
-      "at": "2026-11-25T03:56:48Z",
-      "ago": "10 days ago"
-    },
-    {
-      "label": "PUSH",
-      "repo": "kaushalrog/study_iit",
-      "url": "https://github.com/kaushalrog/study_iit",
-      "detail": "Pushed code",
-      "at": "2026-11-19T13:11:45Z",
-      "ago": "16 days ago"
-    },
-    {
-      "label": "PUSH",
-      "repo": "kaushalrog/orbit-web",
-      "url": "https://github.com/kaushalrog/orbit-web",
-      "detail": "Pushed code",
-      "at": "2026-11-19T13:09:20Z",
-      "ago": "16 days ago"
     }
   ],
   "languages": [
