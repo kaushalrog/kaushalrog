@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T09:47:00Z",
+  "generated_at": "2026-12-17T16:32:36Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 42,
-    "public_repos": 55
+    "public_repos": 62
   },
   "totals": {
     "stars": 25,
@@ -13,12 +13,12 @@
     "streak_days": null
   },
   "latest": {
-    "label": "STAR",
-    "repo": "walidboulanouar/freefall",
-    "url": "https://github.com/walidboulanouar/freefall",
+    "label": "FORK",
+    "repo": "traceroot-ai/traceroot",
+    "url": "https://github.com/traceroot-ai/traceroot",
     "detail": "",
-    "at": "2026-12-16T04:51:03Z",
-    "ago": "1 day ago"
+    "at": "2026-12-17T16:31:52Z",
+    "ago": "just now"
   },
   "projects": [
     {
@@ -80,68 +80,68 @@
   ],
   "feed": [
     {
+      "label": "FORK",
+      "repo": "traceroot-ai/traceroot",
+      "url": "https://github.com/traceroot-ai/traceroot",
+      "detail": "",
+      "at": "2026-12-17T16:31:52Z",
+      "ago": "just now"
+    },
+    {
+      "label": "FORK",
+      "repo": "copperheadhq/copperhead",
+      "url": "https://github.com/copperheadhq/copperhead",
+      "detail": "",
+      "at": "2026-12-17T16:30:04Z",
+      "ago": "2 min ago"
+    },
+    {
+      "label": "FORK",
+      "repo": "pola-rs/polars",
+      "url": "https://github.com/pola-rs/polars",
+      "detail": "",
+      "at": "2026-12-17T16:25:27Z",
+      "ago": "7 min ago"
+    },
+    {
+      "label": "FORK",
+      "repo": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "detail": "",
+      "at": "2026-12-17T14:35:07Z",
+      "ago": "1 hour ago"
+    },
+    {
+      "label": "FORK",
+      "repo": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "detail": "",
+      "at": "2026-12-17T14:27:28Z",
+      "ago": "2 hours ago"
+    },
+    {
+      "label": "FORK",
+      "repo": "docling-project/docling",
+      "url": "https://github.com/docling-project/docling",
+      "detail": "",
+      "at": "2026-12-17T14:13:52Z",
+      "ago": "2 hours ago"
+    },
+    {
+      "label": "FORK",
+      "repo": "huggingface/smolagents",
+      "url": "https://github.com/huggingface/smolagents",
+      "detail": "",
+      "at": "2026-12-17T14:13:01Z",
+      "ago": "2 hours ago"
+    },
+    {
       "label": "STAR",
       "repo": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "detail": "",
       "at": "2026-12-16T04:51:03Z",
       "ago": "1 day ago"
-    },
-    {
-      "label": "PUSH",
-      "repo": "trivora26/sns214",
-      "url": "https://github.com/trivora26/sns214",
-      "detail": "Pushed code",
-      "at": "2026-12-06T05:58:59Z",
-      "ago": "11 days ago"
-    },
-    {
-      "label": "PUSH",
-      "repo": "trivora26/sns214",
-      "url": "https://github.com/trivora26/sns214",
-      "detail": "Pushed code",
-      "at": "2026-12-06T05:50:07Z",
-      "ago": "11 days ago"
-    },
-    {
-      "label": "CREATE",
-      "repo": "trivora26/sns214",
-      "url": "https://github.com/trivora26/sns214",
-      "detail": "branch polish/excellence-sprint",
-      "at": "2026-12-06T05:01:36Z",
-      "ago": "11 days ago"
-    },
-    {
-      "label": "PUSH",
-      "repo": "trivora26/sns214",
-      "url": "https://github.com/trivora26/sns214",
-      "detail": "Pushed code",
-      "at": "2026-12-06T02:33:31Z",
-      "ago": "11 days ago"
-    },
-    {
-      "label": "PUSH",
-      "repo": "trivora26/sns214",
-      "url": "https://github.com/trivora26/sns214",
-      "detail": "Pushed code",
-      "at": "2026-12-06T02:33:28Z",
-      "ago": "11 days ago"
-    },
-    {
-      "label": "PUSH",
-      "repo": "trivora26/sns214",
-      "url": "https://github.com/trivora26/sns214",
-      "detail": "Pushed code",
-      "at": "2026-12-06T02:01:54Z",
-      "ago": "11 days ago"
-    },
-    {
-      "label": "PUSH",
-      "repo": "trivora26/sns214",
-      "url": "https://github.com/trivora26/sns214",
-      "detail": "Pushed code",
-      "at": "2026-12-06T02:01:44Z",
-      "ago": "11 days ago"
     }
   ],
   "languages": [
