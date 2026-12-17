@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T16:32:36Z",
+  "generated_at": "2026-12-17T21:12:01Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 42,
-    "public_repos": 62
+    "public_repos": 65
   },
   "totals": {
     "stars": 25,
@@ -14,11 +14,11 @@
   },
   "latest": {
     "label": "FORK",
-    "repo": "traceroot-ai/traceroot",
-    "url": "https://github.com/traceroot-ai/traceroot",
+    "repo": "langfuse/langfuse",
+    "url": "https://github.com/langfuse/langfuse",
     "detail": "",
-    "at": "2026-12-17T16:31:52Z",
-    "ago": "just now"
+    "at": "2026-12-17T16:45:02Z",
+    "ago": "4 hours ago"
   },
   "projects": [
     {
@@ -44,7 +44,7 @@
       "exists": true,
       "stars": 1,
       "pushed_at": "2026-12-08T18:07:36Z",
-      "last_push": "8 days ago",
+      "last_push": "9 days ago",
       "commits_30d": 1,
       "ci": null,
       "ci_run_url": null
@@ -81,11 +81,35 @@
   "feed": [
     {
       "label": "FORK",
+      "repo": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "detail": "",
+      "at": "2026-12-17T16:45:02Z",
+      "ago": "4 hours ago"
+    },
+    {
+      "label": "FORK",
+      "repo": "bolna-ai/bolna",
+      "url": "https://github.com/bolna-ai/bolna",
+      "detail": "",
+      "at": "2026-12-17T16:42:33Z",
+      "ago": "4 hours ago"
+    },
+    {
+      "label": "FORK",
+      "repo": "open-telemetry/opentelemetry-python",
+      "url": "https://github.com/open-telemetry/opentelemetry-python",
+      "detail": "",
+      "at": "2026-12-17T16:41:39Z",
+      "ago": "4 hours ago"
+    },
+    {
+      "label": "FORK",
       "repo": "traceroot-ai/traceroot",
       "url": "https://github.com/traceroot-ai/traceroot",
       "detail": "",
       "at": "2026-12-17T16:31:52Z",
-      "ago": "just now"
+      "ago": "4 hours ago"
     },
     {
       "label": "FORK",
@@ -93,7 +117,7 @@
       "url": "https://github.com/copperheadhq/copperhead",
       "detail": "",
       "at": "2026-12-17T16:30:04Z",
-      "ago": "2 min ago"
+      "ago": "4 hours ago"
     },
     {
       "label": "FORK",
@@ -101,7 +125,7 @@
       "url": "https://github.com/pola-rs/polars",
       "detail": "",
       "at": "2026-12-17T16:25:27Z",
-      "ago": "7 min ago"
+      "ago": "4 hours ago"
     },
     {
       "label": "FORK",
@@ -109,7 +133,7 @@
       "url": "https://github.com/BerriAI/litellm",
       "detail": "",
       "at": "2026-12-17T14:35:07Z",
-      "ago": "1 hour ago"
+      "ago": "6 hours ago"
     },
     {
       "label": "FORK",
@@ -117,31 +141,7 @@
       "url": "https://github.com/run-llama/llama_index",
       "detail": "",
       "at": "2026-12-17T14:27:28Z",
-      "ago": "2 hours ago"
-    },
-    {
-      "label": "FORK",
-      "repo": "docling-project/docling",
-      "url": "https://github.com/docling-project/docling",
-      "detail": "",
-      "at": "2026-12-17T14:13:52Z",
-      "ago": "2 hours ago"
-    },
-    {
-      "label": "FORK",
-      "repo": "huggingface/smolagents",
-      "url": "https://github.com/huggingface/smolagents",
-      "detail": "",
-      "at": "2026-12-17T14:13:01Z",
-      "ago": "2 hours ago"
-    },
-    {
-      "label": "STAR",
-      "repo": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "detail": "",
-      "at": "2026-12-16T04:51:03Z",
-      "ago": "1 day ago"
+      "ago": "6 hours ago"
     }
   ],
   "languages": [
