@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:56:00Z",
+  "generated_at": "2026-12-22T01:23:34Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 42,
@@ -14,11 +14,11 @@
   },
   "latest": {
     "label": "PR",
-    "repo": "BerriAI/litellm",
-    "url": "https://github.com/BerriAI/litellm",
-    "detail": "opened #60150",
-    "at": "2026-12-21T10:55:14Z",
-    "ago": "8 hours ago"
+    "repo": "docling-project/docling",
+    "url": "https://github.com/docling-project/docling",
+    "detail": "opened #6105",
+    "at": "2026-12-21T19:10:57Z",
+    "ago": "6 hours ago"
   },
   "projects": [
     {
@@ -81,11 +81,19 @@
   "feed": [
     {
       "label": "PR",
+      "repo": "docling-project/docling",
+      "url": "https://github.com/docling-project/docling",
+      "detail": "opened #6105",
+      "at": "2026-12-21T19:10:57Z",
+      "ago": "6 hours ago"
+    },
+    {
+      "label": "PR",
       "repo": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
       "detail": "opened #60150",
       "at": "2026-12-21T10:55:14Z",
-      "ago": "8 hours ago"
+      "ago": "14 hours ago"
     },
     {
       "label": "PR",
@@ -93,7 +101,7 @@
       "url": "https://github.com/BerriAI/litellm",
       "detail": "opened #60149",
       "at": "2026-12-21T10:55:04Z",
-      "ago": "8 hours ago"
+      "ago": "14 hours ago"
     },
     {
       "label": "PR",
@@ -101,7 +109,7 @@
       "url": "https://github.com/BerriAI/litellm",
       "detail": "opened #60148",
       "at": "2026-12-21T10:54:54Z",
-      "ago": "8 hours ago"
+      "ago": "14 hours ago"
     },
     {
       "label": "COMMENT",
@@ -109,7 +117,7 @@
       "url": "https://github.com/BerriAI/litellm",
       "detail": "",
       "at": "2026-12-21T10:54:39Z",
-      "ago": "8 hours ago"
+      "ago": "14 hours ago"
     },
     {
       "label": "PR",
@@ -117,7 +125,7 @@
       "url": "https://github.com/bolna-ai/bolna",
       "detail": "opened #1395",
       "at": "2026-12-21T03:59:12Z",
-      "ago": "14 hours ago"
+      "ago": "21 hours ago"
     },
     {
       "label": "PR",
@@ -125,7 +133,7 @@
       "url": "https://github.com/bolna-ai/bolna",
       "detail": "opened #1394",
       "at": "2026-12-21T03:59:06Z",
-      "ago": "14 hours ago"
+      "ago": "21 hours ago"
     },
     {
       "label": "PR",
@@ -133,15 +141,7 @@
       "url": "https://github.com/bolna-ai/bolna",
       "detail": "opened #1393",
       "at": "2026-12-21T03:59:00Z",
-      "ago": "14 hours ago"
-    },
-    {
-      "label": "PR",
-      "repo": "docling-project/docling",
-      "url": "https://github.com/docling-project/docling",
-      "detail": "opened #6080",
-      "at": "2026-12-21T03:57:32Z",
-      "ago": "14 hours ago"
+      "ago": "21 hours ago"
     }
   ],
   "languages": [
