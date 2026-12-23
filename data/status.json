@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T02:18:24Z",
+  "generated_at": "2026-12-23T09:56:54Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 42,
-    "public_repos": 79
+    "public_repos": 103
   },
   "totals": {
     "stars": 25,
@@ -13,12 +13,12 @@
     "streak_days": null
   },
   "latest": {
-    "label": "PUSH",
-    "repo": "kaushalrog/urllib3",
-    "url": "https://github.com/kaushalrog/urllib3",
-    "detail": "Pushed code",
-    "at": "2026-12-22T17:35:03Z",
-    "ago": "8 hours ago"
+    "label": "PR",
+    "repo": "python-hyper/h2",
+    "url": "https://github.com/python-hyper/h2",
+    "detail": "opened #1387",
+    "at": "2026-12-23T08:45:19Z",
+    "ago": "1 hour ago"
   },
   "projects": [
     {
@@ -80,68 +80,68 @@
   ],
   "feed": [
     {
-      "label": "PUSH",
-      "repo": "kaushalrog/urllib3",
-      "url": "https://github.com/kaushalrog/urllib3",
-      "detail": "Pushed code",
-      "at": "2026-12-22T17:35:03Z",
-      "ago": "8 hours ago"
+      "label": "PR",
+      "repo": "python-hyper/h2",
+      "url": "https://github.com/python-hyper/h2",
+      "detail": "opened #1387",
+      "at": "2026-12-23T08:45:19Z",
+      "ago": "1 hour ago"
     },
     {
       "label": "PR",
-      "repo": "urllib3/urllib3",
-      "url": "https://github.com/urllib3/urllib3",
-      "detail": "opened #5474",
-      "at": "2026-12-22T17:34:59Z",
-      "ago": "8 hours ago"
+      "repo": "yaml/pyyaml",
+      "url": "https://github.com/yaml/pyyaml",
+      "detail": "opened #1066",
+      "at": "2026-12-23T08:45:11Z",
+      "ago": "1 hour ago"
     },
     {
       "label": "PR",
-      "repo": "agronholm/anyio",
-      "url": "https://github.com/agronholm/anyio",
-      "detail": "opened #1574",
-      "at": "2026-12-22T17:30:08Z",
-      "ago": "8 hours ago"
-    },
-    {
-      "label": "CREATE",
-      "repo": "kaushalrog/anyio",
-      "url": "https://github.com/kaushalrog/anyio",
-      "detail": "branch fix/op28-buffered-aclose",
-      "at": "2026-12-22T17:30:05Z",
-      "ago": "8 hours ago"
+      "repo": "yaml/pyyaml",
+      "url": "https://github.com/yaml/pyyaml",
+      "detail": "opened #1065",
+      "at": "2026-12-23T08:45:05Z",
+      "ago": "1 hour ago"
     },
     {
       "label": "PR",
-      "repo": "bentoml/BentoML",
-      "url": "https://github.com/bentoml/BentoML",
-      "detail": "opened #5883",
-      "at": "2026-12-22T17:18:58Z",
-      "ago": "8 hours ago"
+      "repo": "yaml/pyyaml",
+      "url": "https://github.com/yaml/pyyaml",
+      "detail": "opened #1064",
+      "at": "2026-12-23T08:45:00Z",
+      "ago": "1 hour ago"
     },
     {
       "label": "PR",
-      "repo": "bentoml/BentoML",
-      "url": "https://github.com/bentoml/BentoML",
-      "detail": "opened #5882",
-      "at": "2026-12-22T17:18:55Z",
-      "ago": "8 hours ago"
+      "repo": "Delgan/loguru",
+      "url": "https://github.com/Delgan/loguru",
+      "detail": "opened #1597",
+      "at": "2026-12-23T08:44:55Z",
+      "ago": "1 hour ago"
     },
     {
-      "label": "CREATE",
-      "repo": "kaushalrog/BentoML",
-      "url": "https://github.com/kaushalrog/BentoML",
-      "detail": "branch fix/op28-api-decorator-name",
-      "at": "2026-12-22T17:18:53Z",
-      "ago": "8 hours ago"
+      "label": "PR",
+      "repo": "python-hyper/hpack",
+      "url": "https://github.com/python-hyper/hpack",
+      "detail": "opened #312",
+      "at": "2026-12-23T08:44:50Z",
+      "ago": "1 hour ago"
     },
     {
-      "label": "FORK",
-      "repo": "crewAIInc/crewAI",
-      "url": "https://github.com/crewAIInc/crewAI",
-      "detail": "",
-      "at": "2026-12-22T09:37:38Z",
-      "ago": "16 hours ago"
+      "label": "PR",
+      "repo": "python-hyper/h2",
+      "url": "https://github.com/python-hyper/h2",
+      "detail": "opened #1386",
+      "at": "2026-12-23T08:44:46Z",
+      "ago": "1 hour ago"
+    },
+    {
+      "label": "PR",
+      "repo": "tox-dev/tox",
+      "url": "https://github.com/tox-dev/tox",
+      "detail": "opened #4824",
+      "at": "2026-12-23T08:41:46Z",
+      "ago": "1 hour ago"
     }
   ],
   "languages": [
