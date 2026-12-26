@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:58:46Z",
+  "generated_at": "2026-12-26T09:56:24Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 43,
@@ -14,11 +14,11 @@
   },
   "latest": {
     "label": "PR",
-    "repo": "psf/black",
-    "url": "https://github.com/psf/black",
-    "detail": "merged #5936",
-    "at": "2026-12-25T23:28:55Z",
-    "ago": "3 hours ago"
+    "repo": "python-hyper/hpack",
+    "url": "https://github.com/python-hyper/hpack",
+    "detail": "opened #313",
+    "at": "2026-12-26T09:20:25Z",
+    "ago": "35 min ago"
   },
   "projects": [
     {
@@ -81,11 +81,43 @@
   "feed": [
     {
       "label": "PR",
+      "repo": "python-hyper/hpack",
+      "url": "https://github.com/python-hyper/hpack",
+      "detail": "opened #313",
+      "at": "2026-12-26T09:20:25Z",
+      "ago": "35 min ago"
+    },
+    {
+      "label": "PR",
+      "repo": "bolna-ai/bolna",
+      "url": "https://github.com/bolna-ai/bolna",
+      "detail": "opened #1441",
+      "at": "2026-12-26T09:20:19Z",
+      "ago": "36 min ago"
+    },
+    {
+      "label": "ISSUE",
+      "repo": "PrefectHQ/prefect",
+      "url": "https://github.com/PrefectHQ/prefect",
+      "detail": "",
+      "at": "2026-12-26T09:17:42Z",
+      "ago": "38 min ago"
+    },
+    {
+      "label": "ISSUE",
+      "repo": "PrefectHQ/prefect",
+      "url": "https://github.com/PrefectHQ/prefect",
+      "detail": "",
+      "at": "2026-12-26T09:17:34Z",
+      "ago": "38 min ago"
+    },
+    {
+      "label": "PR",
       "repo": "psf/black",
       "url": "https://github.com/psf/black",
       "detail": "merged #5936",
       "at": "2026-12-25T23:28:55Z",
-      "ago": "3 hours ago"
+      "ago": "10 hours ago"
     },
     {
       "label": "PR",
@@ -93,7 +125,7 @@
       "url": "https://github.com/psf/black",
       "detail": "merged #5937",
       "at": "2026-12-25T23:17:40Z",
-      "ago": "3 hours ago"
+      "ago": "10 hours ago"
     },
     {
       "label": "PR",
@@ -101,7 +133,7 @@
       "url": "https://github.com/psf/black",
       "detail": "merged #5938",
       "at": "2026-12-25T23:17:20Z",
-      "ago": "3 hours ago"
+      "ago": "10 hours ago"
     },
     {
       "label": "PUSH",
@@ -109,39 +141,7 @@
       "url": "https://github.com/kaushalrog/sariki",
       "detail": "Pushed code",
       "at": "2026-12-25T18:52:17Z",
-      "ago": "8 hours ago"
-    },
-    {
-      "label": "CREATE",
-      "repo": "kaushalrog/possible-ai",
-      "url": "https://github.com/kaushalrog/possible-ai",
-      "detail": "branch gh-pages",
-      "at": "2026-12-24T10:59:13Z",
-      "ago": "1 day ago"
-    },
-    {
-      "label": "RELEASE",
-      "repo": "kaushalrog/possible-ai",
-      "url": "https://github.com/kaushalrog/possible-ai",
-      "detail": "v0.3.0",
-      "at": "2026-12-24T10:58:05Z",
-      "ago": "1 day ago"
-    },
-    {
-      "label": "ISSUE",
-      "repo": "kaushalrog/possible-ai",
-      "url": "https://github.com/kaushalrog/possible-ai",
-      "detail": "",
-      "at": "2026-12-24T10:57:33Z",
-      "ago": "1 day ago"
-    },
-    {
-      "label": "COMMENT",
-      "repo": "kaushalrog/possible-ai",
-      "url": "https://github.com/kaushalrog/possible-ai",
-      "detail": "",
-      "at": "2026-12-24T10:57:31Z",
-      "ago": "1 day ago"
+      "ago": "15 hours ago"
     }
   ],
   "languages": [
