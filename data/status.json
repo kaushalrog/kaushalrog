@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:56:24Z",
+  "generated_at": "2026-12-26T16:23:20Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 43,
@@ -18,7 +18,7 @@
     "url": "https://github.com/python-hyper/hpack",
     "detail": "opened #313",
     "at": "2026-12-26T09:20:25Z",
-    "ago": "35 min ago"
+    "ago": "7 hours ago"
   },
   "projects": [
     {
@@ -85,7 +85,7 @@
       "url": "https://github.com/python-hyper/hpack",
       "detail": "opened #313",
       "at": "2026-12-26T09:20:25Z",
-      "ago": "35 min ago"
+      "ago": "7 hours ago"
     },
     {
       "label": "PR",
@@ -93,7 +93,7 @@
       "url": "https://github.com/bolna-ai/bolna",
       "detail": "opened #1441",
       "at": "2026-12-26T09:20:19Z",
-      "ago": "36 min ago"
+      "ago": "7 hours ago"
     },
     {
       "label": "ISSUE",
@@ -101,7 +101,7 @@
       "url": "https://github.com/PrefectHQ/prefect",
       "detail": "",
       "at": "2026-12-26T09:17:42Z",
-      "ago": "38 min ago"
+      "ago": "7 hours ago"
     },
     {
       "label": "ISSUE",
@@ -109,7 +109,7 @@
       "url": "https://github.com/PrefectHQ/prefect",
       "detail": "",
       "at": "2026-12-26T09:17:34Z",
-      "ago": "38 min ago"
+      "ago": "7 hours ago"
     },
     {
       "label": "PR",
@@ -117,7 +117,7 @@
       "url": "https://github.com/psf/black",
       "detail": "merged #5936",
       "at": "2026-12-25T23:28:55Z",
-      "ago": "10 hours ago"
+      "ago": "16 hours ago"
     },
     {
       "label": "PR",
@@ -125,7 +125,7 @@
       "url": "https://github.com/psf/black",
       "detail": "merged #5937",
       "at": "2026-12-25T23:17:40Z",
-      "ago": "10 hours ago"
+      "ago": "17 hours ago"
     },
     {
       "label": "PR",
@@ -133,7 +133,7 @@
       "url": "https://github.com/psf/black",
       "detail": "merged #5938",
       "at": "2026-12-25T23:17:20Z",
-      "ago": "10 hours ago"
+      "ago": "17 hours ago"
     },
     {
       "label": "PUSH",
@@ -141,7 +141,7 @@
       "url": "https://github.com/kaushalrog/sariki",
       "detail": "Pushed code",
       "at": "2026-12-25T18:52:17Z",
-      "ago": "15 hours ago"
+      "ago": "21 hours ago"
     }
   ],
   "languages": [
