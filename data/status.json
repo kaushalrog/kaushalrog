@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:28:06Z",
+  "generated_at": "2026-12-28T17:47:10Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 42,
@@ -13,12 +13,12 @@
     "streak_days": null
   },
   "latest": {
-    "label": "ISSUE",
-    "repo": "aio-libs/aiohttp",
-    "url": "https://github.com/aio-libs/aiohttp",
-    "detail": "",
-    "at": "2026-12-27T08:56:31Z",
-    "ago": "21 hours ago"
+    "label": "PR",
+    "repo": "psf/black",
+    "url": "https://github.com/psf/black",
+    "detail": "opened #6020",
+    "at": "2026-12-28T16:08:25Z",
+    "ago": "1 hour ago"
   },
   "projects": [
     {
@@ -80,12 +80,44 @@
   ],
   "feed": [
     {
+      "label": "PR",
+      "repo": "psf/black",
+      "url": "https://github.com/psf/black",
+      "detail": "opened #6020",
+      "at": "2026-12-28T16:08:25Z",
+      "ago": "1 hour ago"
+    },
+    {
+      "label": "PR",
+      "repo": "agronholm/anyio",
+      "url": "https://github.com/agronholm/anyio",
+      "detail": "opened #1592",
+      "at": "2026-12-28T16:07:04Z",
+      "ago": "1 hour ago"
+    },
+    {
+      "label": "PR",
+      "repo": "yaml/pyyaml",
+      "url": "https://github.com/yaml/pyyaml",
+      "detail": "opened #1071",
+      "at": "2026-12-28T13:37:08Z",
+      "ago": "4 hours ago"
+    },
+    {
+      "label": "PR",
+      "repo": "aio-libs/yarl",
+      "url": "https://github.com/aio-libs/yarl",
+      "detail": "opened #2106",
+      "at": "2026-12-28T13:31:49Z",
+      "ago": "4 hours ago"
+    },
+    {
       "label": "ISSUE",
       "repo": "aio-libs/aiohttp",
       "url": "https://github.com/aio-libs/aiohttp",
       "detail": "",
       "at": "2026-12-27T08:56:31Z",
-      "ago": "21 hours ago"
+      "ago": "1 day ago"
     },
     {
       "label": "PUSH",
@@ -93,7 +125,7 @@
       "url": "https://github.com/kaushalrog/black",
       "detail": "Pushed code",
       "at": "2026-12-26T16:30:01Z",
-      "ago": "1 day ago"
+      "ago": "2 days ago"
     },
     {
       "label": "ISSUE",
@@ -101,7 +133,7 @@
       "url": "https://github.com/aio-libs/multidict",
       "detail": "",
       "at": "2026-12-26T16:29:33Z",
-      "ago": "1 day ago"
+      "ago": "2 days ago"
     },
     {
       "label": "PR",
@@ -109,39 +141,7 @@
       "url": "https://github.com/psf/black",
       "detail": "opened #6002",
       "at": "2026-12-26T16:28:14Z",
-      "ago": "1 day ago"
-    },
-    {
-      "label": "PR",
-      "repo": "bentoml/BentoML",
-      "url": "https://github.com/bentoml/BentoML",
-      "detail": "opened #5908",
-      "at": "2026-12-26T16:28:07Z",
-      "ago": "1 day ago"
-    },
-    {
-      "label": "CREATE",
-      "repo": "kaushalrog/BentoML",
-      "url": "https://github.com/kaushalrog/BentoML",
-      "detail": "branch fix/op29-service-path-return",
-      "at": "2026-12-26T16:28:04Z",
-      "ago": "1 day ago"
-    },
-    {
-      "label": "PR",
-      "repo": "bolna-ai/bolna",
-      "url": "https://github.com/bolna-ai/bolna",
-      "detail": "opened #1448",
-      "at": "2026-12-26T16:27:59Z",
-      "ago": "1 day ago"
-    },
-    {
-      "label": "CREATE",
-      "repo": "kaushalrog/bolna",
-      "url": "https://github.com/kaushalrog/bolna",
-      "detail": "branch fix/op29-five-day-analytics",
-      "at": "2026-12-26T16:27:57Z",
-      "ago": "1 day ago"
+      "ago": "2 days ago"
     }
   ],
   "languages": [
