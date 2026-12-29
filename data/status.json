@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T17:47:10Z",
+  "generated_at": "2026-12-29T01:52:38Z",
   "user": "kaushalrog",
   "profile": {
-    "followers": 42,
+    "followers": 43,
     "public_repos": 105
   },
   "totals": {
@@ -14,11 +14,11 @@
   },
   "latest": {
     "label": "PR",
-    "repo": "psf/black",
-    "url": "https://github.com/psf/black",
-    "detail": "opened #6020",
-    "at": "2026-12-28T16:08:25Z",
-    "ago": "1 hour ago"
+    "repo": "pypa/packaging",
+    "url": "https://github.com/pypa/packaging",
+    "detail": "merged #1652",
+    "at": "2026-12-28T22:48:29Z",
+    "ago": "3 hours ago"
   },
   "projects": [
     {
@@ -44,7 +44,7 @@
       "exists": true,
       "stars": 1,
       "pushed_at": "2026-12-08T18:07:36Z",
-      "last_push": "19 days ago",
+      "last_push": "20 days ago",
       "commits_30d": 1,
       "ci": null,
       "ci_run_url": null
@@ -81,11 +81,27 @@
   "feed": [
     {
       "label": "PR",
+      "repo": "pypa/packaging",
+      "url": "https://github.com/pypa/packaging",
+      "detail": "merged #1652",
+      "at": "2026-12-28T22:48:29Z",
+      "ago": "3 hours ago"
+    },
+    {
+      "label": "PR",
+      "repo": "pypa/packaging",
+      "url": "https://github.com/pypa/packaging",
+      "detail": "merged #1653",
+      "at": "2026-12-28T22:47:47Z",
+      "ago": "3 hours ago"
+    },
+    {
+      "label": "PR",
       "repo": "psf/black",
       "url": "https://github.com/psf/black",
       "detail": "opened #6020",
       "at": "2026-12-28T16:08:25Z",
-      "ago": "1 hour ago"
+      "ago": "9 hours ago"
     },
     {
       "label": "PR",
@@ -93,7 +109,7 @@
       "url": "https://github.com/agronholm/anyio",
       "detail": "opened #1592",
       "at": "2026-12-28T16:07:04Z",
-      "ago": "1 hour ago"
+      "ago": "9 hours ago"
     },
     {
       "label": "PR",
@@ -101,7 +117,7 @@
       "url": "https://github.com/yaml/pyyaml",
       "detail": "opened #1071",
       "at": "2026-12-28T13:37:08Z",
-      "ago": "4 hours ago"
+      "ago": "12 hours ago"
     },
     {
       "label": "PR",
@@ -109,7 +125,7 @@
       "url": "https://github.com/aio-libs/yarl",
       "detail": "opened #2106",
       "at": "2026-12-28T13:31:49Z",
-      "ago": "4 hours ago"
+      "ago": "12 hours ago"
     },
     {
       "label": "ISSUE",
@@ -125,22 +141,6 @@
       "url": "https://github.com/kaushalrog/black",
       "detail": "Pushed code",
       "at": "2026-12-26T16:30:01Z",
-      "ago": "2 days ago"
-    },
-    {
-      "label": "ISSUE",
-      "repo": "aio-libs/multidict",
-      "url": "https://github.com/aio-libs/multidict",
-      "detail": "",
-      "at": "2026-12-26T16:29:33Z",
-      "ago": "2 days ago"
-    },
-    {
-      "label": "PR",
-      "repo": "psf/black",
-      "url": "https://github.com/psf/black",
-      "detail": "opened #6002",
-      "at": "2026-12-26T16:28:14Z",
       "ago": "2 days ago"
     }
   ],
