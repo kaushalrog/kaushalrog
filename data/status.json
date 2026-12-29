@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T01:52:38Z",
+  "generated_at": "2026-12-29T09:32:53Z",
   "user": "kaushalrog",
   "profile": {
-    "followers": 43,
+    "followers": 44,
     "public_repos": 105
   },
   "totals": {
@@ -14,11 +14,11 @@
   },
   "latest": {
     "label": "PR",
-    "repo": "pypa/packaging",
-    "url": "https://github.com/pypa/packaging",
-    "detail": "merged #1652",
-    "at": "2026-12-28T22:48:29Z",
-    "ago": "3 hours ago"
+    "repo": "aio-libs/multidict",
+    "url": "https://github.com/aio-libs/multidict",
+    "detail": "opened #1889",
+    "at": "2026-12-29T06:51:52Z",
+    "ago": "2 hours ago"
   },
   "projects": [
     {
@@ -81,11 +81,59 @@
   "feed": [
     {
       "label": "PR",
+      "repo": "aio-libs/multidict",
+      "url": "https://github.com/aio-libs/multidict",
+      "detail": "opened #1889",
+      "at": "2026-12-29T06:51:52Z",
+      "ago": "2 hours ago"
+    },
+    {
+      "label": "PR",
+      "repo": "bentoml/BentoML",
+      "url": "https://github.com/bentoml/BentoML",
+      "detail": "opened #5911",
+      "at": "2026-12-29T06:49:50Z",
+      "ago": "2 hours ago"
+    },
+    {
+      "label": "PR",
+      "repo": "tqdm/tqdm",
+      "url": "https://github.com/tqdm/tqdm",
+      "detail": "opened #2060",
+      "at": "2026-12-29T06:45:44Z",
+      "ago": "2 hours ago"
+    },
+    {
+      "label": "PR",
+      "repo": "psf/black",
+      "url": "https://github.com/psf/black",
+      "detail": "opened #6029",
+      "at": "2026-12-29T06:44:01Z",
+      "ago": "2 hours ago"
+    },
+    {
+      "label": "PR",
+      "repo": "yaml/pyyaml",
+      "url": "https://github.com/yaml/pyyaml",
+      "detail": "opened #1072",
+      "at": "2026-12-29T06:42:34Z",
+      "ago": "2 hours ago"
+    },
+    {
+      "label": "PR",
+      "repo": "pypa/packaging",
+      "url": "https://github.com/pypa/packaging",
+      "detail": "opened #1670",
+      "at": "2026-12-29T04:56:34Z",
+      "ago": "4 hours ago"
+    },
+    {
+      "label": "PR",
       "repo": "pypa/packaging",
       "url": "https://github.com/pypa/packaging",
       "detail": "merged #1652",
       "at": "2026-12-28T22:48:29Z",
-      "ago": "3 hours ago"
+      "ago": "10 hours ago"
     },
     {
       "label": "PR",
@@ -93,55 +141,7 @@
       "url": "https://github.com/pypa/packaging",
       "detail": "merged #1653",
       "at": "2026-12-28T22:47:47Z",
-      "ago": "3 hours ago"
-    },
-    {
-      "label": "PR",
-      "repo": "psf/black",
-      "url": "https://github.com/psf/black",
-      "detail": "opened #6020",
-      "at": "2026-12-28T16:08:25Z",
-      "ago": "9 hours ago"
-    },
-    {
-      "label": "PR",
-      "repo": "agronholm/anyio",
-      "url": "https://github.com/agronholm/anyio",
-      "detail": "opened #1592",
-      "at": "2026-12-28T16:07:04Z",
-      "ago": "9 hours ago"
-    },
-    {
-      "label": "PR",
-      "repo": "yaml/pyyaml",
-      "url": "https://github.com/yaml/pyyaml",
-      "detail": "opened #1071",
-      "at": "2026-12-28T13:37:08Z",
-      "ago": "12 hours ago"
-    },
-    {
-      "label": "PR",
-      "repo": "aio-libs/yarl",
-      "url": "https://github.com/aio-libs/yarl",
-      "detail": "opened #2106",
-      "at": "2026-12-28T13:31:49Z",
-      "ago": "12 hours ago"
-    },
-    {
-      "label": "ISSUE",
-      "repo": "aio-libs/aiohttp",
-      "url": "https://github.com/aio-libs/aiohttp",
-      "detail": "",
-      "at": "2026-12-27T08:56:31Z",
-      "ago": "1 day ago"
-    },
-    {
-      "label": "PUSH",
-      "repo": "kaushalrog/black",
-      "url": "https://github.com/kaushalrog/black",
-      "detail": "Pushed code",
-      "at": "2026-12-26T16:30:01Z",
-      "ago": "2 days ago"
+      "ago": "10 hours ago"
     }
   ],
   "languages": [
