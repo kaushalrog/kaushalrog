@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:59:06Z",
+  "generated_at": "2026-12-29T23:36:11Z",
   "user": "kaushalrog",
   "profile": {
     "followers": 44,
@@ -14,11 +14,11 @@
   },
   "latest": {
     "label": "PR",
-    "repo": "aio-libs/multidict",
-    "url": "https://github.com/aio-libs/multidict",
-    "detail": "opened #1889",
-    "at": "2026-12-29T06:51:52Z",
-    "ago": "11 hours ago"
+    "repo": "psf/black",
+    "url": "https://github.com/psf/black",
+    "detail": "merged #6020",
+    "at": "2026-12-29T18:32:41Z",
+    "ago": "5 hours ago"
   },
   "projects": [
     {
@@ -44,7 +44,7 @@
       "exists": true,
       "stars": 1,
       "pushed_at": "2026-12-08T18:07:36Z",
-      "last_push": "20 days ago",
+      "last_push": "21 days ago",
       "commits_30d": 1,
       "ci": null,
       "ci_run_url": null
@@ -81,11 +81,35 @@
   "feed": [
     {
       "label": "PR",
+      "repo": "psf/black",
+      "url": "https://github.com/psf/black",
+      "detail": "merged #6020",
+      "at": "2026-12-29T18:32:41Z",
+      "ago": "5 hours ago"
+    },
+    {
+      "label": "PR",
+      "repo": "psf/black",
+      "url": "https://github.com/psf/black",
+      "detail": "merged #6002",
+      "at": "2026-12-29T18:10:46Z",
+      "ago": "5 hours ago"
+    },
+    {
+      "label": "PUSH",
+      "repo": "kaushalrog/tqdm",
+      "url": "https://github.com/kaushalrog/tqdm",
+      "detail": "Pushed code",
+      "at": "2026-12-29T06:54:04Z",
+      "ago": "16 hours ago"
+    },
+    {
+      "label": "PR",
       "repo": "aio-libs/multidict",
       "url": "https://github.com/aio-libs/multidict",
       "detail": "opened #1889",
       "at": "2026-12-29T06:51:52Z",
-      "ago": "11 hours ago"
+      "ago": "16 hours ago"
     },
     {
       "label": "PR",
@@ -93,7 +117,15 @@
       "url": "https://github.com/bentoml/BentoML",
       "detail": "opened #5911",
       "at": "2026-12-29T06:49:50Z",
-      "ago": "11 hours ago"
+      "ago": "16 hours ago"
+    },
+    {
+      "label": "CREATE",
+      "repo": "kaushalrog/BentoML",
+      "url": "https://github.com/kaushalrog/BentoML",
+      "detail": "branch fix/op29-bento-interval-endpoints",
+      "at": "2026-12-29T06:49:48Z",
+      "ago": "16 hours ago"
     },
     {
       "label": "PR",
@@ -101,7 +133,7 @@
       "url": "https://github.com/tqdm/tqdm",
       "detail": "opened #2060",
       "at": "2026-12-29T06:45:44Z",
-      "ago": "11 hours ago"
+      "ago": "16 hours ago"
     },
     {
       "label": "PR",
@@ -109,39 +141,7 @@
       "url": "https://github.com/psf/black",
       "detail": "opened #6029",
       "at": "2026-12-29T06:44:01Z",
-      "ago": "11 hours ago"
-    },
-    {
-      "label": "PR",
-      "repo": "yaml/pyyaml",
-      "url": "https://github.com/yaml/pyyaml",
-      "detail": "opened #1072",
-      "at": "2026-12-29T06:42:34Z",
-      "ago": "11 hours ago"
-    },
-    {
-      "label": "PR",
-      "repo": "pypa/packaging",
-      "url": "https://github.com/pypa/packaging",
-      "detail": "opened #1670",
-      "at": "2026-12-29T04:56:34Z",
-      "ago": "13 hours ago"
-    },
-    {
-      "label": "PR",
-      "repo": "pypa/packaging",
-      "url": "https://github.com/pypa/packaging",
-      "detail": "merged #1652",
-      "at": "2026-12-28T22:48:29Z",
-      "ago": "19 hours ago"
-    },
-    {
-      "label": "PR",
-      "repo": "pypa/packaging",
-      "url": "https://github.com/pypa/packaging",
-      "detail": "merged #1653",
-      "at": "2026-12-28T22:47:47Z",
-      "ago": "19 hours ago"
+      "ago": "16 hours ago"
     }
   ],
   "languages": [
