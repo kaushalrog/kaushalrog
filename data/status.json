@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-30T15:07:39Z",
+  "generated_at": "2026-12-30T21:22:03Z",
   "user": "kaushalrog",
   "profile": {
-    "followers": 44,
-    "public_repos": 106
+    "followers": 45,
+    "public_repos": 108
   },
   "totals": {
     "stars": 25,
-    "own_repos": 28,
+    "own_repos": 29,
     "commits_30d": 1,
     "contributions_year": null,
     "streak_days": null
   },
   "latest": {
     "label": "FORK",
-    "repo": "OPEN-SOURCE-ENGINEERS-OSE/RSI",
-    "url": "https://github.com/OPEN-SOURCE-ENGINEERS-OSE/RSI",
+    "repo": "navaddip/pdftoexcel",
+    "url": "https://github.com/navaddip/pdftoexcel",
     "detail": "",
-    "at": "2026-12-30T03:50:27Z",
-    "ago": "11 hours ago"
+    "at": "2026-12-30T18:32:41Z",
+    "ago": "2 hours ago"
   },
   "projects": [
     {
@@ -44,7 +44,7 @@
       "exists": true,
       "stars": 1,
       "pushed_at": "2026-12-08T18:07:36Z",
-      "last_push": "21 days ago",
+      "last_push": "22 days ago",
       "commits_30d": 1,
       "ci": null,
       "ci_run_url": null
@@ -81,11 +81,19 @@
   "feed": [
     {
       "label": "FORK",
+      "repo": "navaddip/pdftoexcel",
+      "url": "https://github.com/navaddip/pdftoexcel",
+      "detail": "",
+      "at": "2026-12-30T18:32:41Z",
+      "ago": "2 hours ago"
+    },
+    {
+      "label": "FORK",
       "repo": "OPEN-SOURCE-ENGINEERS-OSE/RSI",
       "url": "https://github.com/OPEN-SOURCE-ENGINEERS-OSE/RSI",
       "detail": "",
       "at": "2026-12-30T03:50:27Z",
-      "ago": "11 hours ago"
+      "ago": "17 hours ago"
     },
     {
       "label": "PR",
@@ -93,7 +101,7 @@
       "url": "https://github.com/psf/black",
       "detail": "merged #6029",
       "at": "2026-12-30T03:09:26Z",
-      "ago": "11 hours ago"
+      "ago": "18 hours ago"
     },
     {
       "label": "PR",
@@ -101,7 +109,7 @@
       "url": "https://github.com/psf/black",
       "detail": "merged #6020",
       "at": "2026-12-29T18:32:41Z",
-      "ago": "20 hours ago"
+      "ago": "1 day ago"
     },
     {
       "label": "PR",
@@ -109,7 +117,7 @@
       "url": "https://github.com/psf/black",
       "detail": "merged #6002",
       "at": "2026-12-29T18:10:46Z",
-      "ago": "20 hours ago"
+      "ago": "1 day ago"
     },
     {
       "label": "PUSH",
@@ -133,14 +141,6 @@
       "url": "https://github.com/bentoml/BentoML",
       "detail": "opened #5911",
       "at": "2026-12-29T06:49:50Z",
-      "ago": "1 day ago"
-    },
-    {
-      "label": "CREATE",
-      "repo": "kaushalrog/BentoML",
-      "url": "https://github.com/kaushalrog/BentoML",
-      "detail": "branch fix/op29-bento-interval-endpoints",
-      "at": "2026-12-29T06:49:48Z",
       "ago": "1 day ago"
     }
   ],
